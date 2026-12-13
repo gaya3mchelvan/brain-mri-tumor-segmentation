@@ -1,0 +1,53 @@
+Category,Metric,Value,Observations
+Dataset Overview,Dataset Total Files (Filtered Cohorts),730.0,Includes only the two target cohort folders.
+Dataset Overview,Dataset Total Size (Bytes),1727632847.0,Includes only the two target cohort folders.
+Dataset Overview,Dataset Total Size (MB),1647.5990743637085,Includes only the two target cohort folders.
+Dataset Overview,Dataset Total Size (GB),1.608983471058309,Includes only the two target cohort folders.
+Dataset Overview,Number of Unique Folders,2.0,Includes only the two target cohort folders.
+Sequential Processing,total_files_processed,744.0,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,total_size_bytes,2101626782.0,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,total_size_mb,2004.267484664917,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,average_file_size_mb,2.6939090053763444,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,min_file_size_mb,0.0001,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,max_file_size_mb,355.3264,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,execution_time_seconds,0.0360794779999196,Evaluated using single-threaded Pandas implementation.
+Sequential Processing,throughput_files_per_second,20621.14091566562,Evaluated using single-threaded Pandas implementation.
+Spark Processing,total_files_processed,730.0,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,total_size_bytes,1727632847.0,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,total_size_mb,1647.5990743637085,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,average_file_size_mb,2.256985033374943,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,minimum_file_size_mb,0.033888816833496,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,maximum_file_size_mb,6.353255271911621,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,cached_spark_aggregation_time_seconds,3.116003673000023,Evaluated using cached Spark DataFrames in local mode.
+Spark Processing,spark_throughput_files_per_second,234.27443501604452,Evaluated using cached Spark DataFrames in local mode.
+Comparison Analysis,total_records,730.0,Side-by-side performance ratio calculations.
+Comparison Analysis,sequential_execution_time_seconds,0.0229726689999552,Side-by-side performance ratio calculations.
+Comparison Analysis,spark_cached_aggregation_time_seconds,3.116003673000023,Side-by-side performance ratio calculations.
+Comparison Analysis,sequential_throughput_files_per_second,31776.89105264275,Side-by-side performance ratio calculations.
+Comparison Analysis,spark_throughput_files_per_second,234.2744350160445,Side-by-side performance ratio calculations.
+Comparison Analysis,speedup_ratio_spark_vs_sequential,0.0073724781517467,Side-by-side performance ratio calculations.
+Comparison Analysis,spark_minus_sequential_time_seconds,3.093031004000068,Side-by-side performance ratio calculations.
+Comparison Analysis,pandas_faster_ratio,135.63960169391285,Side-by-side performance ratio calculations.
+Scalability Workload 100,sequential_execution_time_seconds,0.0143050379999749,Scalability metrics for subset of 100 records.
+Scalability Workload 100,spark_execution_time_seconds,1.5644542840000213,Scalability metrics for subset of 100 records.
+Scalability Workload 100,sequential_throughput_files_per_second,6990.544170534539,Scalability metrics for subset of 100 records.
+Scalability Workload 100,spark_throughput_files_per_second,63.92005252100971,Scalability metrics for subset of 100 records.
+Scalability Workload 100,spark_speedup_ratio,0.0091437878027343,Scalability metrics for subset of 100 records.
+Scalability Workload 250,sequential_execution_time_seconds,0.0221349850000933,Scalability metrics for subset of 250 records.
+Scalability Workload 250,spark_execution_time_seconds,1.1468895509999584,Scalability metrics for subset of 250 records.
+Scalability Workload 250,sequential_throughput_files_per_second,11294.337899887689,Scalability metrics for subset of 250 records.
+Scalability Workload 250,spark_throughput_files_per_second,217.98088558922535,Scalability metrics for subset of 250 records.
+Scalability Workload 250,spark_speedup_ratio,0.0193000145312982,Scalability metrics for subset of 250 records.
+Scalability Workload 500,sequential_execution_time_seconds,0.0233484240000052,Scalability metrics for subset of 500 records.
+Scalability Workload 500,spark_execution_time_seconds,1.6225868570002149,Scalability metrics for subset of 500 records.
+Scalability Workload 500,sequential_throughput_files_per_second,21414.721610327422,Scalability metrics for subset of 500 records.
+Scalability Workload 500,spark_throughput_files_per_second,308.1499137275052,Scalability metrics for subset of 500 records.
+Scalability Workload 500,spark_speedup_ratio,0.0143896296825496,Scalability metrics for subset of 500 records.
+Scalability Workload 730,sequential_execution_time_seconds,0.045324674999847,Scalability metrics for subset of 730 records.
+Scalability Workload 730,spark_execution_time_seconds,1.7293384560000504,Scalability metrics for subset of 730 records.
+Scalability Workload 730,sequential_throughput_files_per_second,16106.017307404043,Scalability metrics for subset of 730 records.
+Scalability Workload 730,spark_throughput_files_per_second,422.12673723134895,Scalability metrics for subset of 730 records.
+Scalability Workload 730,spark_speedup_ratio,0.0262092564024064,Scalability metrics for subset of 730 records.
+Partition Scalability (P=1),throughput_files_per_second,388.9823892725992,Execution metrics with partition count set to 1.
+Partition Scalability (P=2),throughput_files_per_second,568.410130321492,Execution metrics with partition count set to 2.
+Partition Scalability (P=4),throughput_files_per_second,554.5503734969707,Execution metrics with partition count set to 4.

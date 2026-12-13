@@ -1,0 +1,4 @@
+default_partition_count,tested_partition_count,execution_time_seconds,throughput_files_per_second
+1,1,1.97740753700009,369.1702324081749
+1,2,2.1187218239999766,344.547354792343
+1,4,3.2781412999997883,222.68716726763643

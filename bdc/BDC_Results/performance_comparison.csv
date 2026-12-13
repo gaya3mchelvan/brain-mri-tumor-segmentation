@@ -1,0 +1,9 @@
+metric,value
+total_records,730.0
+sequential_execution_time_seconds,0.022972668999955204
+spark_cached_aggregation_time_seconds,3.116003673000023
+sequential_throughput_files_per_second,31776.89105264275
+spark_throughput_files_per_second,234.27443501604452
+speedup_ratio_spark_vs_sequential,0.007372478151746721
+spark_minus_sequential_time_seconds,3.0930310040000677
+pandas_faster_ratio,135.63960169391285

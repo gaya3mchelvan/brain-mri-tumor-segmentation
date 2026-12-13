@@ -1,0 +1,9 @@
+metric,value
+total_files_processed,744.0
+total_size_bytes,2101626782.0
+total_size_mb,2004.267484664917
+average_file_size_mb,2.6939090053763444
+min_file_size_mb,0.0001
+max_file_size_mb,355.3264
+execution_time_seconds,0.03607947799991962
+throughput_files_per_second,20621.14091566562

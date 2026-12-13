@@ -1,0 +1,17 @@
+# Core Web Dashboard & System Monitoring
+streamlit>=1.30.0
+psutil>=5.9.0
+
+# Numerical & Image Processing
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Deep Learning Framework (PyTorch)
+torch>=2.0.0
+
+# Big Data Distributed Computing (Optional for local testing; required for Apache Spark)
+# Note: Apache Spark requires a 64-bit Java Runtime (JRE/JDK 8, 11, or 17)
+pyspark>=3.4.0

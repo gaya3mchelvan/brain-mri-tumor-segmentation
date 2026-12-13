@@ -1,0 +1,184 @@
+/* ==============================================================================
+   Brain MRI Tumor Segmentation System - Medical AI Dark Theme
+   ============================================================================== */
+
+/* Base Streamlit overrides */
+.stApp {
+    background-color: #0b0f19;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Suppress Streamlit default auto-generated multipage navigation */
+[data-testid="stSidebarNav"],
+[data-testid="stSidebarNavItems"],
+div[data-testid="stSidebarNav"],
+ul[data-testid="stSidebarNavItems"] {
+    display: none !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #0e1424;
+    border-right: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+[data-testid="stSidebar"] .stMarkdown h1,
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #f8fafc;
+}
+
+/* Metric and Card Container */
+.medical-card {
+    background-color: #151b2e;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.medical-card:hover {
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+.medical-card-purple {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.medical-card-blue {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.medical-card-cyan {
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+/* Status Badges */
+.badge-ready {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-pending {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-unavailable {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+.badge-real {
+    display: inline-block;
+    padding: 3px 10px;
+    background-color: rgba(16, 185, 129, 0.18);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    border-radius: 16px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-sim {
+    display: inline-block;
+    padding: 3px 10px;
+    background-color: rgba(6, 182, 212, 0.18);
+    color: #67e8f9;
+    border: 1px solid rgba(6, 182, 212, 0.4);
+    border-radius: 16px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.banner-sim {
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+    border: 1px solid rgba(6, 182, 212, 0.35);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: 0.88rem;
+    color: #bae6fd;
+}
+
+/* Modern Gradient Title */
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(120deg, #ffffff 0%, #c4b5fd 40%, #93c5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #94a3b8;
+    margin-bottom: 24px;
+    font-weight: 400;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.45);
+    color: #ffffff !important;
+}
+
+/* Metric Display Values */
+[data-testid="stMetricValue"] {
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94a3b8;
+}
+
+/* Diagnostic code viewer */
+pre {
+    background-color: #0a0e17 !important;
+    border: 1px solid #1f293d !important;
+    border-radius: 8px;
+}

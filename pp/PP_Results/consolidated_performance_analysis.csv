@@ -1,0 +1,16 @@
+Experiment Category,Workload Parameter,Baseline Metric Time (ms),Optimized Metric Time (ms),Computed Speedup Factor (x),Additional Parameter Info
+Matrix Multiplication (SIMD),64x64,0.245225,0.135285,1.8126547658646563,AVX2 SIMD Optimization vs Scalar
+Matrix Multiplication (OpenMP),64x64,0.246691,0.24059,1.02535849370298,OpenMP 2 Threads vs 1 Thread
+Matrix Multiplication (Shared CUDA),64x64,0.143872,0.1412,1.0189235127478755,Shared Memory CUDA vs Basic CUDA
+Matrix Multiplication (SIMD),128x128,3.06101,1.012448,3.0233750276557414,AVX2 SIMD Optimization vs Scalar
+Matrix Multiplication (OpenMP),128x128,3.09651,4.17407,0.741844291063638,OpenMP 2 Threads vs 1 Thread
+Matrix Multiplication (Shared CUDA),128x128,0.153568,0.1545,0.9939676375404531,Shared Memory CUDA vs Basic CUDA
+Matrix Multiplication (SIMD),256x256,20.478533,6.95498,2.944441680637471,AVX2 SIMD Optimization vs Scalar
+Matrix Multiplication (OpenMP),256x256,32.6252,23.266667,1.4022292062717878,OpenMP 2 Threads vs 1 Thread
+Matrix Multiplication (Shared CUDA),256x256,0.317003,0.3172,0.9993789407313998,Shared Memory CUDA vs Basic CUDA
+Vector Addition (Kernel-Only),100K,0.0494,0.0505,0.9782178217821782,GPU Kernel vs CPU Sequential
+Vector Addition (Full Pipeline),100K,0.0494,0.1812,0.2726269315673289,GPU H2D + Kernel + D2H vs CPU
+Vector Addition (Kernel-Only),1M,0.6708,0.0884,7.588235294117646,GPU Kernel vs CPU Sequential
+Vector Addition (Full Pipeline),1M,0.6708,1.0909,0.6149051242093684,GPU H2D + Kernel + D2H vs CPU
+Vector Addition (Kernel-Only),10M,9.653,0.5284,18.268357305071916,GPU Kernel vs CPU Sequential
+Vector Addition (Full Pipeline),10M,9.653,10.1385,0.9521132317403955,GPU H2D + Kernel + D2H vs CPU

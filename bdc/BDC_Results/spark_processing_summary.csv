@@ -1,0 +1,9 @@
+metric,value
+total_files_processed,730.0
+total_size_bytes,1727632847.0
+total_size_mb,1647.5990743637085
+average_file_size_mb,2.256985033374943
+minimum_file_size_mb,0.033888816833496094
+maximum_file_size_mb,6.353255271911621
+cached_spark_aggregation_time_seconds,3.116003673000023
+spark_throughput_files_per_second,234.27443501604455

@@ -1,0 +1,68 @@
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv-wsl/
+
+# Test, lint & IDE caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Datasets & BraTS-Africa MRI volumes (preserve directory placeholder only)
+dataset/*
+!dataset/.gitkeep
+*.nii
+*.nii.gz
+
+# Large PyTorch checkpoints (355 MB best_unet_checkpoint.pth hosted via GitHub Releases / LFS outside repo)
+models/*.pth
+*.pth
+
+# Automated editor backups, logs & temporary files
+backups/
+*.bak
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Compiled local native binaries (keep pp/cuda_kernel.cu source)
+*.dll
+*.so
+*.dylib
+*.exe
+*.obj
+*.exp
+*.lib
+
+# Credentials, environment secrets & local Streamlit secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini

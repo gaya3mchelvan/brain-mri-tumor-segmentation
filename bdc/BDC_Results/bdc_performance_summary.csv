@@ -1,0 +1,9 @@
+Metric / Metric Parameter,Value
+Workload Record Size,730
+Sequential Pandas Processing Time (s),0.022973 seconds
+Spark Cached Aggregation Time (s),3.116004 seconds
+Sequential Pandas Throughput (files/s),31776.89 files/sec
+Spark Aggregation Throughput (files/s),234.27 files/sec
+Calculated Spark Speedup Factor,0.007372x
+Execution Speed Ratio (Pandas / Spark),135.64x faster
+System with Faster Execution Performance,Sequential Pandas

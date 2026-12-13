@@ -1,0 +1,10 @@
+{
+  "environment": {
+    "platform": "Google Colab",
+    "gpu_model": "NVIDIA Tesla T4",
+    "vram_gb": 15.0,
+    "notes": "External recorded benchmarks executed on Google Colab. Kept strictly separate from local Windows host diagnostics."
+  },
+  "status": "awaiting_recorded_data",
+  "parts": []
+}
